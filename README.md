@@ -2,11 +2,11 @@
 
 **Predictive maintenance for industrial equipment. Forecasts how many operating cycles a machine has left before failure, from live sensor data.**
 
-![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-model-F7931E?logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-data-150458?logo=pandas&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-UI-FF4B4B?logo=streamlit&logoColor=white)
-![License](https://img.shields.io/badge/license-MIT-green)
+![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=plastic&logo=python&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-model-F7931E?style=plastic&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-data-150458?style=plastic&logo=pandas&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-UI-FF4B4B?style=plastic&logo=streamlit&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green?style=plastic)
 
 ![PulseGuard screenshot](assets/screenshot.png)
 
