@@ -10,6 +10,8 @@
 
 ![PulseGuard screenshot](assets/screenshot.png)
 
+**[▶ Watch the demo video](https://ahmedwalidbarakat.github.io/Portfolio-Ahmed/pulseguard-demo.mp4)**: the fleet status table, sensor trends, predicted vs. actual remaining life on a held-out machine, and a machine flagged for service.
+
 ## What it does
 
 PulseGuard watches a fleet of machines' sensor readings (temperature, vibration, pressure) and predicts **Remaining Useful Life (RUL)**, meaning how many more operating cycles until failure, for each one. Instead of waiting for a breakdown or over-servicing on a fixed schedule, maintenance can be scheduled based on each machine's actual predicted wear.
